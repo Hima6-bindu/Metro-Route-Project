@@ -1,0 +1,6 @@
+Miyapur Ameerpet 13 22
+Ameerpet ParadeGround 5 10
+ParadeGround MGBS 7 12
+Ameerpet Dilsukhnagar 9 18
+MGBS LBnagar 10 20
+Dilsukhnagar LBnagar 5 10
